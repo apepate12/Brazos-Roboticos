@@ -490,14 +490,14 @@ function drawPixel(st) {
    const cx = pc.width / 2;
    const cy = pc.height / 2 + 15 * sc;
 
-   drawHand(pctx, cx - 62*sc, cy, st.Left||['c','c','c','c','c'], sc, false);
-   drawHand(pctx, cx + 62*sc, cy, st.Right||['c','c','c','c','c'], sc, true);
+   drawHand(pctx, cx - 75*sc, cy, st.Right||['c','c','c','c','c'], sc, true);
+   drawHand(pctx, cx + 75*sc, cy, st.Left||['c','c','c','c','c'], sc, false);
 
    pctx.font = `${Math.round(8*sc)}px sans-serif`;
    pctx.fillStyle = 'rgba(255,255,255,0.1)';
    pctx.textAlign = 'center';
-   pctx.fillText('IZQUIERDO', cx - 48*sc, 13*sc);
-   pctx.fillText('DERECHO', cx + 48*sc, 13*sc);
+   pctx.fillText('DERECHO', cx - 75*sc, 13*sc);
+   pctx.fillText('IZQUIERDO', cx + 75*sc, 13*sc);
 }
 
 function drawHand(ctx, ox, oy, st, s, mirror) {
